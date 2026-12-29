@@ -1,6 +1,6 @@
 # Home Assistant app (add-on). Raise version for every change, or HA won't see an update.
 name: Kitchen
-version: "1.0.0"
+version: "1.0.1"
 slug: kitchen
 description: Weekly meals, cook mode, ratings and unpacking, published from the kitchen repo.
 url: https://github.com/danrspencer/kitchen-app

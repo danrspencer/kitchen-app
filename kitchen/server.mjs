@@ -176,7 +176,7 @@ const ingress = serve(async (req, res) => {
 });
 
 // ---------- signed publish and sync ----------
-let lastStamp = 0;
+let lastStamp = Date.now(); // nothing signed before we started, so a restart can't allow a replay
 function checkSignature(req, path, body) {
   const stamp = Number(req.headers['x-kitchen-time']);
   const hash = createHash('sha256').update(body).digest('hex');
